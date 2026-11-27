@@ -31,7 +31,6 @@ A 24/7 home server on an old PC (i5-3570K, RX 470 4 GB, 8 GB DDR3). It gives fri
 - Autostart with systemd, ufw, monitoring scripts, config backups
 - Troubleshot the network (netplan, DHCP), moved the printer to another subnet, fixed CUPS queue freezes
 
-[Live server](https://mat.taile19e43.ts.net/)
 
 ### [Home AI Chat](https://github.com/Matthew-Guba/home-ai-chat)
 Web chat for the home AI server: React interface, Node.js/Express layer, Qwen3-4B in llama.cpp.
